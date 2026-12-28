@@ -14,13 +14,6 @@
      return;
    }
    if(b.tagName==='A'){b.setAttribute('href','#');b.removeAttribute('target');b.removeAttribute('rel');b.setAttribute('role','button');b.addEventListener('keydown',e=>{if(e.key===' '){e.preventDefault();b.click()}})}
-   if(c.type==='audio'){
-     const note=document.createElement('small');
-     note.textContent='Audio no oficial';
-     note.setAttribute('data-accion-note','audio');
-     note.style.cssText='display:block;margin-top:4px;font-size:10px;line-height:1.25;color:#5f6368;font-weight:500;text-align:center;';
-     b.insertAdjacentElement('afterend',note);
-   }
    b.addEventListener('click',e=>{e.preventDefault();if(c.type==='message'){window.alert(c.message);return}startAudio()});
  });
  function startAudio(){
